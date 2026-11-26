@@ -1,0 +1,24 @@
+# Dados: grandes e baixáveis de novo
+sql/dados/
+*.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gpkg
+
+dados/
+
+
+# Arquivos temporários e de sistema
+~$*
+*.lock
+__pycache__/
+.Rhistory
+
+# Senhas e configurações locais (nunca versionar)
+.env
+.pgpass
+
+
