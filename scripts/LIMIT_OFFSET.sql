@@ -1,0 +1,14 @@
+SELECT * FROM produtos
+ORDER BY preco
+LIMIT 3;
+
+SELECT * FROM produtos 
+ORDER BY preco DESC
+LIMIT 5 OFFSET 2;
+
+SELECT * FROM produtos 
+LIMIT 5 OFFSET 2;
+
+
+
+
